@@ -71,13 +71,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: ["8.2", "8.3", "8.4", "8.5"]
+        php: ["8.3", "8.4", "8.5"]
         filament: ["4", "5"]
         stability: [prefer-lowest, prefer-stable]
         exclude:
-          # Filament 5 needs Livewire 4, whose Pest plugin needs PHP 8.3 (the package itself installs on 8.2).
-          - php: "8.2"
-            filament: "5"
           # The lowest Laravel versions predate PHP 8.5.
           - php: "8.5"
             stability: prefer-lowest
