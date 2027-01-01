@@ -2,6 +2,12 @@
 
 All notable changes to `packstub/filament-rating` are documented here.
 
+## Unreleased
+
+- PHP 8.3 is the lowest supported version: Filament 4 no longer installs on PHP 8.2 without a release that carries a security advisory
+
+**Upgrading:** PHP must be at least 8.3.
+
 ## 1.0.0 — 2026-11-25
 
 The first stable release: the field, the columns, the entry, the filter and the summarizers now follow semantic versioning. The PHP namespace is now `Packstub\Rating`.
